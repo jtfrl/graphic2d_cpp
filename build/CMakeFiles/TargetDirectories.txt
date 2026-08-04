@@ -1,0 +1,3 @@
+/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/build/CMakeFiles/PEinT.dir
+/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/build/CMakeFiles/edit_cache.dir
+/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/build/CMakeFiles/rebuild_cache.dir

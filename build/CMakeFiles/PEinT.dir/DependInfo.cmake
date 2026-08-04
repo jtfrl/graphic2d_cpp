@@ -1,0 +1,34 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/lib/lodepng/lodepng.cpp" "CMakeFiles/PEinT.dir/lib/lodepng/lodepng.cpp.o" "gcc" "CMakeFiles/PEinT.dir/lib/lodepng/lodepng.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/lib/lodepng/lodepng_util.cpp" "CMakeFiles/PEinT.dir/lib/lodepng/lodepng_util.cpp.o" "gcc" "CMakeFiles/PEinT.dir/lib/lodepng/lodepng_util.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/lib/tinyxml2/tinyxml2.cpp" "CMakeFiles/PEinT.dir/lib/tinyxml2/tinyxml2.cpp.o" "gcc" "CMakeFiles/PEinT.dir/lib/tinyxml2/tinyxml2.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/main.cpp" "CMakeFiles/PEinT.dir/src/main.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/main.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/msg_system/error.cpp" "CMakeFiles/PEinT.dir/src/msg_system/error.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/msg_system/error.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/objects/backgrounds/background.cpp" "CMakeFiles/PEinT.dir/src/objects/backgrounds/background.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/objects/backgrounds/background.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/objects/backgrounds/checkerboardBackground.cpp" "CMakeFiles/PEinT.dir/src/objects/backgrounds/checkerboardBackground.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/objects/backgrounds/checkerboardBackground.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/objects/backgrounds/interpoledBackground.cpp" "CMakeFiles/PEinT.dir/src/objects/backgrounds/interpoledBackground.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/objects/backgrounds/interpoledBackground.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/objects/circle.cpp" "CMakeFiles/PEinT.dir/src/objects/circle.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/objects/circle.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/objects/line.cpp" "CMakeFiles/PEinT.dir/src/objects/line.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/objects/line.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/objects/polyline.cpp" "CMakeFiles/PEinT.dir/src/objects/polyline.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/objects/polyline.cpp.o.d"
+  "/home/lab-ensino/jtfrl/minicurso cg dia2/minicurso-de-computacao-grafica-Dia2/src/parser.cpp" "CMakeFiles/PEinT.dir/src/parser.cpp.o" "gcc" "CMakeFiles/PEinT.dir/src/parser.cpp.o.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")
