@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/main.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/src/main.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/src/main.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/main.cpp.o"
+},
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/msg_system/error.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/src/msg_system/error.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/src/msg_system/error.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/msg_system/error.cpp.o"
+},
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/backgrounds/background.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds/background.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds/background.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/backgrounds/background.cpp.o"
+},
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/backgrounds/checkerboardBackground.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds/checkerboardBackground.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds/checkerboardBackground.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/backgrounds/checkerboardBackground.cpp.o"
+},
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/backgrounds/interpoledBackground.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds/interpoledBackground.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds/interpoledBackground.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/backgrounds/interpoledBackground.cpp.o"
+},
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/lib/lodepng/lodepng.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/lib/lodepng/lodepng.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/lib/lodepng/lodepng.cpp",
+  "output": "CMakeFiles/PEinT.dir/lib/lodepng/lodepng.cpp.o"
+},
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/lib/lodepng/lodepng_util.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/lib/lodepng/lodepng_util.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/lib/lodepng/lodepng_util.cpp",
+  "output": "CMakeFiles/PEinT.dir/lib/lodepng/lodepng_util.cpp.o"
+},
+{
+  "directory": "/workspaces/graphic2d_cpp/simple_colors/build",
+  "command": "/usr/bin/c++  -I/workspaces/graphic2d_cpp/simple_colors/src -I/workspaces/graphic2d_cpp/simple_colors/src/filters -I/workspaces/graphic2d_cpp/simple_colors/src/fills -I/workspaces/graphic2d_cpp/simple_colors/src/objects -I/workspaces/graphic2d_cpp/simple_colors/src/objects/backgrounds -I/workspaces/graphic2d_cpp/simple_colors/src/msg_system -I/workspaces/graphic2d_cpp/simple_colors/lib -I/workspaces/graphic2d_cpp/simple_colors/lib/ssmath -I/workspaces/graphic2d_cpp/simple_colors/lib/CLI11 -I/workspaces/graphic2d_cpp/simple_colors/lib/cyCodeBase -I/workspaces/graphic2d_cpp/simple_colors/lib/lodepng -I/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/lib/tinyxml2/tinyxml2.cpp.o -c /workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2/tinyxml2.cpp",
+  "file": "/workspaces/graphic2d_cpp/simple_colors/lib/tinyxml2/tinyxml2.cpp",
+  "output": "CMakeFiles/PEinT.dir/lib/tinyxml2/tinyxml2.cpp.o"
+}
+]

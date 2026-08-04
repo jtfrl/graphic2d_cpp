@@ -1,0 +1,3 @@
+/workspaces/graphic2d_cpp/simple_colors/build/CMakeFiles/PEinT.dir
+/workspaces/graphic2d_cpp/simple_colors/build/CMakeFiles/edit_cache.dir
+/workspaces/graphic2d_cpp/simple_colors/build/CMakeFiles/rebuild_cache.dir
