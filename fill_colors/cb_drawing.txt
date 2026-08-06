@@ -1,0 +1,25 @@
+  FloodFill fill_tool;
+    
+  Rectangle cb_r({1,1},{800,180});
+
+  cb_r.drawObject(canvas, RGBColor{0.,0.25,0.75});
+
+  Rectangle cb_r2({1,241},{800,301});
+
+  cb_r2.drawObject(canvas, RGBColor{0.45,0.,0.05});
+
+  Rectangle cb_r3({1,301},{800,361});
+
+  cb_r3.drawObject(canvas, RGBColor{0.,0.25,0.75});
+
+  Polygon cb_star1({{285,60},{320,100},{355,60},{285,121},{355,121},{240,150},{395,150},{280,170},{355,170},{320,195}});
+
+  cb_star1.drawObject(canvas, RGBColor{0.,0.75,0.75});
+   
+  fill_tool.fill(canvas, {320,140}, RGBColor{0., 0.75,0.75});
+
+  fill_tool.fill(canvas, {20,20}, RGBColor{0., 0.25,0.75});
+
+  fill_tool.fill(canvas, {400,210}, RGBColor{0.45,0.,0.05});
+
+  fill_tool.fill(canvas, {400,310}, RGBColor{0., 0.25,0.75});
