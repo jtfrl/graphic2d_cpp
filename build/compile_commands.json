@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/fills/fill.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/fills/fill.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/fills/fill.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/fills/fill.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/fills/floodFill.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/fills/floodFill.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/fills/floodFill.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/fills/floodFill.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/fills/scanlineFill.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/fills/scanlineFill.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/fills/scanlineFill.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/fills/scanlineFill.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/iterm.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/iterm.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/iterm.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/iterm.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/main.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/main.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/main.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/msg_system/error.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system/error.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system/error.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/msg_system/error.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/backgrounds/background.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds/background.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds/background.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/backgrounds/background.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/backgrounds/checkerboardBackground.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds/checkerboardBackground.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds/checkerboardBackground.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/backgrounds/checkerboardBackground.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/backgrounds/interpoledBackground.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds/interpoledBackground.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds/interpoledBackground.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/backgrounds/interpoledBackground.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/bezier.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/bezier.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/bezier.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/bezier.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/circle.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/circle.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/circle.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/circle.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/ellipse.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/ellipse.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/ellipse.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/ellipse.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/line.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/line.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/line.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/line.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/polygon.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/polygon.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/polygon.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/polygon.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/polyline.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/polyline.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/polyline.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/polyline.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/square.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/square.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/square.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/square.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/objects/transform.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/objects/transform.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/transform.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/objects/transform.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/src/parser.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/src/parser.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/src/parser.cpp",
+  "output": "CMakeFiles/PEinT.dir/src/parser.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/lib/lodepng/lodepng.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng/lodepng.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng/lodepng.cpp",
+  "output": "CMakeFiles/PEinT.dir/lib/lodepng/lodepng.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/lib/lodepng/lodepng_util.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng/lodepng_util.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng/lodepng_util.cpp",
+  "output": "CMakeFiles/PEinT.dir/lib/lodepng/lodepng_util.cpp.o"
+},
+{
+  "directory": "/home/lab-ensino/minicurso-de-computacao-grafica/build",
+  "command": "/usr/bin/c++  -I/home/lab-ensino/minicurso-de-computacao-grafica/src -I/home/lab-ensino/minicurso-de-computacao-grafica/src/fills -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects -I/home/lab-ensino/minicurso-de-computacao-grafica/src/objects/backgrounds -I/home/lab-ensino/minicurso-de-computacao-grafica/src/msg_system -I/home/lab-ensino/minicurso-de-computacao-grafica/lib -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/ssmath -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/CLI11 -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/cyCodeBase -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/lodepng -I/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2 -g -std=gnu++17 -Wall -Wextra -Wpedantic -g -o CMakeFiles/PEinT.dir/lib/tinyxml2/tinyxml2.cpp.o -c /home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2/tinyxml2.cpp",
+  "file": "/home/lab-ensino/minicurso-de-computacao-grafica/lib/tinyxml2/tinyxml2.cpp",
+  "output": "CMakeFiles/PEinT.dir/lib/tinyxml2/tinyxml2.cpp.o"
+}
+]
